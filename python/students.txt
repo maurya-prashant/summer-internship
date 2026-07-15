@@ -1,0 +1,13 @@
+ID: 102
+Name: Isabelle
+Roll No: 13
+Class: 4H
+H
+rse: CSE
+----------------
+ID: 102
+Name: Jonathan
+Roll No: 13
+Class: 4H
+Course: CSE
+----------------

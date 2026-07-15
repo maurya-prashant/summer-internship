@@ -1,0 +1,2 @@
+{'name': 'Rahul', 'age': 20, 'marks': 89}
+{'name': 'Raman', 'age': 21, 'marks': 90}
